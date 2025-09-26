@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name | Vector Artist</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p>Professional Vector Artist</p>
+    <nav>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="#order">Order</a>
+    </nav>
+  </header>
+
+  <section id="gallery">
+    <h2>My Work</h2>
+    <div class="gallery-grid">
+      <img src="assets/art1.jpg" alt="Artwork 1">
+      <img src="assets/art2.jpg" alt="Artwork 2">
+      <img src="assets/art3.jpg" alt="Artwork 3">
+      <!-- Add more images -->
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <section id="order">
+    <h2>Order a Commission</h2>
+    <p>To order a custom vector artwork, please contact me via the form above or email me directly at <strong>your@email.com</strong>.</p>
+    <!-- Or add another form here -->
+  </section>
+
+  <footer>
+    <p>© 2025 Your Name | Vector Artist</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
